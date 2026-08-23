@@ -1,180 +1,117 @@
-# Hi 👋, I'm Pratham Diwakar
+# Hi, I'm Pratham Diwakar 👋
 
-<h3 align="center">
-AI Engineer • Generative AI • Agentic AI • Building Production AI Systems
-</h3>
+### Junior AI Engineer | RAG | LLM Apps | AI Agents | Document Automation | FastAPI
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&center=true&vCenter=true&width=700&lines=AI+Engineer;Building+Production+AI+Applications;FastAPI+%7C+Docker+%7C+Qdrant;RAG+%7C+LLMs+%7C+AI+Agents;Always+Learning+Always+Shipping" />
-</p>
+I build production-oriented AI applications around existing foundation models — especially RAG systems, document intelligence workflows, AI agents, and automation tools.
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=diwakar7619&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-</p>
+I am currently open to:
 
----
+- Junior AI Engineer / GenAI Engineer roles
+- AI application engineering internships/fellowships
+- Freelance AI automation projects
+- Paid project-based work around RAG, document processing, and LLM workflows
 
-# 🚀 About Me
-
-🧠 AI Engineer focused on building production-ready AI systems.
-
-Currently working on
-
-- 🤖 Agentic AI
-- 🔍 Retrieval-Augmented Generation (RAG)
-- ⚡ FastAPI APIs
-- 🐳 Dockerized AI Services
-- 🧩 Vector Databases
-- ☁️ Cloud Deployment
+📩 Contact: diwakarpratham7619@gmail.com  
+🔗 LinkedIn: https://www.linkedin.com/in/pratham-diwakar-a19792273/
 
 ---
 
-# 🎯 Current Mission
+## What I Build
 
-> Build AI applications that solve real-world problems.
-
-Current focus
-
-- Production RAG Platform
-- Multi-Agent Systems
-- AI Automation
-- LLM Engineering
-- AI APIs
+- RAG systems over PDFs, DOCX, TXT, and internal documents
+- FastAPI-based AI backends
+- Qdrant/vector database retrieval systems
+- Multi-agent LLM workflows
+- AI-powered invoice/receipt extraction workflows
+- Research automation agents
+- Resume/JD matching and job-intelligence tools
 
 ---
 
-# 🛠 Tech Stack
+## Featured Projects
 
-<p align="center">
+### 1. Production-Oriented RAG Platform
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,docker,git,github,linux,postgresql,mysql,vscode,bash,postman"/>
+A FastAPI + Qdrant + Sentence Transformers + Groq RAG backend for grounded question-answering over documents.
 
-</p>
+**Highlights**
+- PDF, DOCX, TXT document loading
+- Chunking and embeddings
+- Qdrant semantic retrieval
+- LLM answer generation
+- Modular orchestration
+- Error handling and logging
+- Pytest-based tests
 
----
+**Tech:** Python, FastAPI, Qdrant, Sentence Transformers, Groq, pytest
 
-# 🤖 AI Stack
-
-- Gemini
-- LangChain
-- Qdrant
-- Sentence Transformers
-- HuggingFace
-- FastAPI
-- Docker
-- REST APIs
+Repo: https://github.com/diwakar7619/Production-RAG-Platform
 
 ---
 
-# 📂 Featured Projects
+### 2. AI Job Hunt Agent
 
-### 🚀 Production RAG Platform
+A Google ADK multi-agent system that analyzes job descriptions, evaluates resumes, identifies skill gaps, and generates recruiter outreach.
 
-Production-ready Retrieval-Augmented Generation system using FastAPI, Docker and Qdrant.
+**Highlights**
+- Specialized agents for JD analysis, resume analysis, recommendations, and outreach
+- Structured JSON outputs
+- Human review workflow
+- Streamlit interface
 
----
+**Tech:** Python, Google ADK, Gemini, Streamlit
 
-### 🤖 AI Job Hunt Agent
-
-Autonomous AI agent that analyzes resumes and job descriptions and generates personalized recommendations.
-
----
-
-### 📄 Document Intelligence API
-
-Production API for document parsing, embeddings and semantic search.
+Repo: https://github.com/diwakar7619/ai-job-hunt-agent
 
 ---
 
-### 🌦 Async Weather Intelligence
+### 3. Autonomous Research Agent
 
-Async Python project demonstrating concurrency using asyncio.
+An AI research assistant that searches the web, aggregates sources, removes duplicate information, synthesizes insights, and exports PDF/Markdown reports.
 
----
+**Tech:** Python, Gemini, Tavily, Streamlit, SQLite, ReportLab
 
-# 📚 Currently Learning
-
-- Agentic AI
-- AI System Design
-- LLM Engineering
-- Cloud Deployment
-- Kubernetes
-- Production ML Infrastructure
+Repo: https://github.com/diwakar7619/autonomous-research-agent
 
 ---
 
-# 📊 GitHub Stats
+### 4. AI Receipt & Invoice Extraction Workflow
 
-<p align="center">
+An n8n workflow that processes invoices/receipts from Google Drive, performs OCR, extracts structured expense data with AI, logs results to Google Sheets, and organizes files automatically.
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=diwakar7619&show_icons=true&theme=tokyonight"/>
+**Tech:** n8n, OpenAI, Google Vision OCR, Google Drive, Google Sheets
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diwakar7619&layout=compact&theme=tokyonight"/>
-
-</p>
+Repo: https://github.com/diwakar7619/AI-Receipt-Invoice-Extraction-Workflow
 
 ---
 
-# 🔥 GitHub Streak
+## Current Focus
 
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=diwakar7619&theme=tokyonight"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=diwakar7619&theme=tokyo-night"/>
-
-</p>
+- RAG evaluation
+- LLM observability
+- AI agents with tool calling
+- Production AI system design
+- Document automation use cases
+- AI-assisted programming systems
 
 ---
 
-# 🏆 GitHub Trophies
+## Tech Stack
 
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=diwakar7619&theme=tokyonight&row=1&column=6"/>
-
-</p>
-
----
-
-# 🌐 Connect With Me
-
-<p align="left">
-
-<a href="YOUR_LINKEDIN">
-
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-
-</a>
-
-<a href="YOUR_GMAIL">
-
-<img src="https://skillicons.dev/icons?i=gmail"/>
-
-</a>
-
-</p>
+**Languages:** Python, SQL  
+**Backend:** FastAPI, REST APIs, Async Python  
+**AI/LLM:** RAG, Agents, Prompt Engineering, Structured Outputs, LLM APIs  
+**Retrieval:** Qdrant, Vector Databases, Sentence Transformers, Semantic Search  
+**Automation:** n8n, Google Sheets, Google Drive APIs  
+**Infra:** Docker, Git, GitHub, Google Cloud basics  
+**Testing:** pytest, API testing, pipeline testing
 
 ---
 
-# 💡 Philosophy
+## Looking For
 
-> "Don't just build AI models. Build AI products that people actually use."
+I am actively looking for junior AI engineering roles, internships, fellowships, and freelance AI automation assignments.
 
----
+If you need someone to build a RAG system, document intelligence tool, AI workflow, or LLM-powered backend, feel free to contact me.
 
-<p align="center">
-
-⭐ Thanks for visiting my profile.
-
-Let's build the future with AI.
-
-</p>
+📩 Email: diwakarpratham7619@gmail.com
